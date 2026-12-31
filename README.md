@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=gab496218-ui&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Linux%20tools%2C%20games%20and%20AI%20agents&descAlignY=65" alt="header banner" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img width="100%" src="assets/header-light.svg" alt="gab496218-ui: Linux tools, games and AI agents" /></picture>
 </p>
 
 <p align="center">
@@ -11,10 +11,19 @@
   <a href="https://github.com/gab496218-ui?tab=followers"><img src="https://img.shields.io/github/followers/gab496218-ui?label=followers&style=flat&color=36bcf7" alt="followers" /></a>
 </p>
 
+## Projects
+
+| Project | What it does |
+|---|---|
+| [**Monolith (Linux port)**](https://github.com/hexor8/Monolith/pull/1) | Run several Claude Code and Codex agents side by side. My merged PR added Linux support, DeepSeek as its own choice and agents messaging each other. Upstream: [hexor8/Monolith](https://github.com/hexor8/Monolith) |
+| [**warehouse-manager**](https://github.com/gab496218-ui/warehouse-manager) | Park Steam/Heroic/Lutris games on a second (even failing) drive, verified byte for byte, and bring them back. |
+| [**launchfix**](https://github.com/gab496218-ui/launchfix) | Community-tested Steam launch options for Linux: one YAML file per game, plus a CLI that applies them with backup and undo. |
+| [**lean-engineer**](https://github.com/gab496218-ui/lean-engineer) | A Claude Code skill that cuts token use alongside Ponytail. |
+
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,bash,powershell,electron,qt,linux,git,github,githubactions&perline=12" alt="tech stack" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,html,css,bash,powershell,electron,qt,linux,git,github,githubactions&perline=12&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,html,css,bash,powershell,electron,qt,linux,git,github,githubactions&perline=12&theme=light" /><img src="https://skillicons.dev/icons?i=python,js,html,css,bash,powershell,electron,qt,linux,git,github,githubactions&perline=12&theme=light" alt="tech stack" /></picture>
 </p>
 
 <p align="center">
@@ -27,44 +36,46 @@
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
 </p>
 
-## Projects
-
-| Project | What it does |
-|---|---|
-| [**Monolith (Linux port)**](https://github.com/hexor8/Monolith/pull/1) | Run several Claude Code and Codex agents side by side. My merged PR added Linux support, DeepSeek as its own choice and agents messaging each other. Upstream: [hexor8/Monolith](https://github.com/hexor8/Monolith) |
-| [**warehouse-manager**](https://github.com/gab496218-ui/warehouse-manager) | Park Steam/Heroic/Lutris games on a second (even failing) drive, verified byte for byte, and bring them back. |
-| [**launchfix**](https://github.com/gab496218-ui/launchfix) | Community-tested Steam launch options for Linux: one YAML file per game, plus a CLI that applies them with backup and undo. |
-| [**lean-engineer**](https://github.com/gab496218-ui/lean-engineer) | A Claude Code skill that cuts token use alongside Ponytail. |
+## Featured repos
 
 <p align="center">
-  <a href="https://github.com/hexor8/Monolith"><img src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-Monolith.svg" alt="Monolith" /></a>
-  <a href="https://github.com/gab496218-ui/warehouse-manager"><img src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-warehouse-manager.svg" alt="warehouse-manager" /></a>
-  <a href="https://github.com/gab496218-ui/launchfix"><img src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-launchfix.svg" alt="launchfix" /></a>
-  <a href="https://github.com/gab496218-ui/lean-engineer"><img src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-lean-engineer.svg" alt="lean-engineer" /></a>
+  <a href="https://github.com/hexor8/Monolith"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-Monolith-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-Monolith-light.svg" /><img width="400" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-Monolith-light.svg" alt="Monolith" /></picture></a>
+  <a href="https://github.com/gab496218-ui/warehouse-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-warehouse-manager-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-warehouse-manager-light.svg" /><img width="400" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-warehouse-manager-light.svg" alt="warehouse-manager" /></picture></a>
+  <a href="https://github.com/gab496218-ui/launchfix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-launchfix-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-launchfix-light.svg" /><img width="400" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-launchfix-light.svg" alt="launchfix" /></picture></a>
+  <a href="https://github.com/gab496218-ui/lean-engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-lean-engineer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-lean-engineer-light.svg" /><img width="400" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/pin-lean-engineer-light.svg" alt="lean-engineer" /></picture></a>
 </p>
 
-## GitHub stats
+## Stats
 
 <p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/stats.svg" alt="GitHub stats" />
-  <img height="170" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/top-langs.svg" alt="Top languages" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/stats-light.svg" /><img height="170" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/stats-light.svg" alt="GitHub stats" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/top-langs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/top-langs-light.svg" /><img height="170" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/top-langs-light.svg" alt="Top languages" /></picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=gab496218-ui&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=gab496218-ui&hide_border=true&background=00000000&theme=github-dark-blue" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=gab496218-ui&hide_border=true&background=00000000&theme=default" /><img src="https://streak-stats.demolab.com?user=gab496218-ui&hide_border=true&background=00000000&theme=default" alt="GitHub streak" /></picture>
 </p>
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=gab496218-ui&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="trophies" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=gab496218-ui&no-frame=true&no-bg=true&margin-w=6&row=1&theme=darkhub" /><source media="(prefers-color-scheme: light)" srcset="https://github-trophies.vercel.app/?username=gab496218-ui&no-frame=true&no-bg=true&margin-w=6&row=1&theme=flat" /><img src="https://github-trophies.vercel.app/?username=gab496218-ui&no-frame=true&no-bg=true&margin-w=6&row=1&theme=flat" alt="trophies" /></picture>
 </p>
+
+## Contributions in 3D
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/profile-night-rainbow.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/profile-green-animate.svg" /><img width="100%" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/profile-green-animate.svg" alt="3D contribution graph" /></picture>
+</p>
+
+<details>
+<summary><b>Metrics: contribution calendar and habits</b></summary>
+<p align="center"><img src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/metrics.svg" alt="metrics" /></p>
+</details>
 
 ## Contribution snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/github-contribution-grid-snake.svg" />
-</picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/github-contribution-grid-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/github-contribution-grid-snake.svg" /><img width="100%" src="https://raw.githubusercontent.com/gab496218-ui/gab496218-ui/output/github-contribution-grid-snake.svg" alt="contribution snake" /></picture>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />

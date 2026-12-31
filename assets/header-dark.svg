@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="gab496218-ui: Linux tools, games and AI agents">
 <style>
-.t{font:700 54px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:none;stroke:url(#g);stroke-width:1.6;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3s ease forwards,fill 1s 2.6s ease forwards}
-.s{font:500 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;opacity:0;animation:up 1s 2.8s ease forwards}
+.t{font:700 54px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:url(#g);stroke:url(#g);stroke-width:1.6;stroke-dasharray:900;animation:draw 3s ease backwards,fill 1s 2.6s ease backwards}
+.s{font:500 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;animation:up 1s 2.8s ease backwards}
 .c{fill:#36bcf7;animation:blink 1s steps(1) infinite}
 .l{stroke:url(#g);stroke-width:2;stroke-dasharray:6 10;animation:dash 6s linear infinite}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes fill{to{fill:url(#g)}}
+@keyframes draw{from{stroke-dashoffset:900;fill-opacity:0}to{stroke-dashoffset:0;fill-opacity:0}}
+@keyframes fill{from{fill-opacity:0}to{fill-opacity:1}}
 @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes blink{50%{opacity:0}}
 @keyframes dash{to{stroke-dashoffset:-160}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.t{fill:url(#g);stroke-dashoffset:0}.s{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t{font:700 54px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:url(#g);stroke:url(#g);stroke-width:1.6;stroke-dasharray:900;animation:draw 3s ease backwards,fill 1s 2.6s ease backwards}.s{opacity:1}}
 </style>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
