@@ -98,7 +98,7 @@ jobs:
           path: dist/pin-lean-engineer-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
-      - uses: yoshi389111/github-profile-3d-contrib@0.9.3
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: gab496218-ui
