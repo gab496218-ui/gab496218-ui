@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="gab496218-ui: Linux tools, games and AI agents">
+<style>
+.t{font:700 54px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:none;stroke:url(#g);stroke-width:1.6;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3s ease forwards,fill 1s 2.6s ease forwards}
+.s{font:500 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;opacity:0;animation:up 1s 2.8s ease forwards}
+.c{fill:#36bcf7;animation:blink 1s steps(1) infinite}
+.l{stroke:url(#g);stroke-width:2;stroke-dasharray:6 10;animation:dash 6s linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fill{to{fill:url(#g)}}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@keyframes dash{to{stroke-dashoffset:-160}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t{fill:url(#g);stroke-dashoffset:0}.s{opacity:1}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#36bcf7"><animate attributeName="stop-color" values="#36bcf7;#a371f7;#3fb950;#36bcf7" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#a371f7"><animate attributeName="stop-color" values="#a371f7;#3fb950;#36bcf7;#a371f7" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#21262d" stroke-width="1"/></pattern>
+</defs>
+<rect width="1000" height="240" rx="16" fill="url(#bg)"/>
+<rect width="1000" height="240" rx="16" fill="url(#grid)" opacity=".6"/>
+<circle cx="70" cy="170" r="3" fill="#36bcf7" opacity=".5"><animate attributeName="cy" values="170;152;170" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="5s" repeatCount="indefinite"/></circle><circle cx="160" cy="60" r="2" fill="#a371f7" opacity=".5"><animate attributeName="cy" values="60;42;60" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7s" repeatCount="indefinite"/></circle><circle cx="300" cy="190" r="2.5" fill="#3fb950" opacity=".5"><animate attributeName="cy" values="190;172;190" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6s" repeatCount="indefinite"/></circle><circle cx="880" cy="50" r="3" fill="#36bcf7" opacity=".5"><animate attributeName="cy" values="50;32;50" dur="6.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6.5s" repeatCount="indefinite"/></circle><circle cx="960" cy="170" r="2" fill="#a371f7" opacity=".5"><animate attributeName="cy" values="170;152;170" dur="5.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="5.5s" repeatCount="indefinite"/></circle><circle cx="780" cy="200" r="2.5" fill="#3fb950" opacity=".5"><animate attributeName="cy" values="200;182;200" dur="7.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7.5s" repeatCount="indefinite"/></circle><circle cx="520" cy="40" r="1.8" fill="#36bcf7" opacity=".5"><animate attributeName="cy" values="40;22;40" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="8s" repeatCount="indefinite"/></circle>
+<text x="500" y="122" text-anchor="middle" class="t">gab496218-ui</text>
+<text x="500" y="166" text-anchor="middle" class="s">&gt; Linux tools · games · AI agents<tspan class="c"> _</tspan></text>
+<line x1="200" y1="196" x2="800" y2="196" class="l"/>
+</svg>
